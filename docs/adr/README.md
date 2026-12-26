@@ -24,3 +24,4 @@ MutualSpec の主要な決定の記録です。形式: 状況 → 決定 → 検
 | [0018](0018-license.md) | ライセンス: コード・スキーマ・ルール・サンプルは MIT、設計文書は CC BY 4.0 | Accepted |
 | [0019](0019-decision-loop-and-adr-plugin.md) | 判断のループ: ADR を提案から決定まで回し、決定の記録をプラグインとして提供する | Proposed |
 | [0020](0020-okf-as-projection.md) | OKF（Open Knowledge Format）との関係: 正本は変えず、書き出し先の 1 つとして扱う | Proposed |
+| [0021](0021-human-and-ai-readable-format.md) | 設計の前提: 人と AI の双方が理解できるデータ構造で持つ | Proposed |
